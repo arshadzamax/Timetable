@@ -1,0 +1,2140 @@
+{
+    "metadata": {
+        "num_courses": 200,
+        "num_rooms": 20,
+        "num_timeslots": 40,
+        "num_groups": 20
+    },
+    "rooms": [
+        {
+            "id": 0,
+            "capacity": 39
+        },
+        {
+            "id": 1,
+            "capacity": 81
+        },
+        {
+            "id": 2,
+            "capacity": 35
+        },
+        {
+            "id": 3,
+            "capacity": 59
+        },
+        {
+            "id": 4,
+            "capacity": 96
+        },
+        {
+            "id": 5,
+            "capacity": 49
+        },
+        {
+            "id": 6,
+            "capacity": 98
+        },
+        {
+            "id": 7,
+            "capacity": 34
+        },
+        {
+            "id": 8,
+            "capacity": 33
+        },
+        {
+            "id": 9,
+            "capacity": 38
+        },
+        {
+            "id": 10,
+            "capacity": 70
+        },
+        {
+            "id": 11,
+            "capacity": 36
+        },
+        {
+            "id": 12,
+            "capacity": 33
+        },
+        {
+            "id": 13,
+            "capacity": 47
+        },
+        {
+            "id": 14,
+            "capacity": 100
+        },
+        {
+            "id": 15,
+            "capacity": 67
+        },
+        {
+            "id": 16,
+            "capacity": 97
+        },
+        {
+            "id": 17,
+            "capacity": 72
+        },
+        {
+            "id": 18,
+            "capacity": 41
+        },
+        {
+            "id": 19,
+            "capacity": 80
+        }
+    ],
+    "groups": {
+        "0": [
+            37,
+            44,
+            46,
+            49,
+            80,
+            84,
+            150,
+            151,
+            188
+        ],
+        "1": [
+            29,
+            33,
+            36,
+            40,
+            77,
+            93,
+            98,
+            103,
+            104,
+            106,
+            107,
+            109,
+            134,
+            152,
+            164
+        ],
+        "2": [
+            1,
+            6,
+            11,
+            15,
+            23,
+            42,
+            47,
+            78,
+            79,
+            90,
+            95,
+            128,
+            178,
+            183,
+            190
+        ],
+        "3": [
+            2,
+            9,
+            16,
+            29,
+            54,
+            67,
+            89,
+            91,
+            131,
+            144,
+            162,
+            170,
+            172,
+            180
+        ],
+        "4": [
+            0,
+            4,
+            28,
+            63,
+            68,
+            71,
+            77,
+            78,
+            96,
+            105,
+            146,
+            166,
+            171
+        ],
+        "5": [
+            7,
+            18,
+            24,
+            45,
+            53,
+            54,
+            61,
+            82,
+            91,
+            92,
+            106,
+            112,
+            116,
+            117,
+            135,
+            153,
+            155,
+            158,
+            173,
+            196,
+            198
+        ],
+        "6": [
+            21,
+            30,
+            50,
+            66,
+            74,
+            86,
+            99,
+            109,
+            137,
+            143,
+            148,
+            152,
+            158,
+            167,
+            195,
+            199
+        ],
+        "7": [
+            3,
+            47,
+            55,
+            62,
+            76,
+            80,
+            81,
+            90,
+            114,
+            123,
+            132,
+            134,
+            135,
+            166,
+            171,
+            179,
+            182
+        ],
+        "8": [
+            4,
+            32,
+            34,
+            38,
+            58,
+            69,
+            86,
+            97,
+            103,
+            104,
+            126,
+            143,
+            199
+        ],
+        "9": [
+            8,
+            11,
+            35,
+            45,
+            55,
+            70,
+            87,
+            95,
+            102,
+            107,
+            127,
+            138,
+            145,
+            156,
+            157,
+            163,
+            191,
+            192
+        ],
+        "10": [
+            3,
+            6,
+            16,
+            40,
+            51,
+            56,
+            65,
+            72,
+            73,
+            85,
+            89,
+            110,
+            115,
+            118,
+            141,
+            144,
+            150,
+            195
+        ],
+        "11": [
+            0,
+            8,
+            12,
+            13,
+            22,
+            56,
+            74,
+            75,
+            83,
+            88,
+            94,
+            108,
+            110,
+            119,
+            125,
+            129,
+            151,
+            161,
+            169,
+            186,
+            187,
+            198
+        ],
+        "12": [
+            7,
+            19,
+            25,
+            26,
+            27,
+            28,
+            31,
+            33,
+            38,
+            53,
+            94,
+            97,
+            100,
+            112,
+            137,
+            141,
+            159,
+            179,
+            194,
+            197
+        ],
+        "13": [
+            41,
+            49,
+            60,
+            64,
+            73,
+            111,
+            117,
+            121,
+            124,
+            129,
+            156,
+            160,
+            164,
+            175,
+            177,
+            189,
+            193
+        ],
+        "14": [
+            1,
+            24,
+            71,
+            139
+        ],
+        "15": [
+            26,
+            35,
+            52,
+            57,
+            60,
+            70,
+            102,
+            131,
+            133,
+            147,
+            148,
+            154,
+            165,
+            181,
+            185,
+            196
+        ],
+        "16": [
+            20,
+            32,
+            67,
+            87,
+            100,
+            101,
+            113,
+            116,
+            121,
+            149,
+            162,
+            168,
+            169,
+            177
+        ],
+        "17": [
+            2,
+            14,
+            36,
+            41,
+            58,
+            79,
+            99,
+            113,
+            120,
+            122,
+            126,
+            140,
+            167,
+            184
+        ],
+        "18": [
+            17,
+            19,
+            61,
+            88,
+            128,
+            130,
+            133,
+            136,
+            142,
+            154
+        ],
+        "19": [
+            5,
+            10,
+            39,
+            43,
+            48,
+            59,
+            63,
+            101,
+            120,
+            125,
+            163,
+            168,
+            172,
+            174,
+            176,
+            185,
+            197
+        ]
+    },
+    "courses": [
+        {
+            "id": 0,
+            "groups": [
+                11,
+                4
+            ],
+            "required_capacity": 32,
+            "teacher_id": 54
+        },
+        {
+            "id": 1,
+            "groups": [
+                14,
+                2
+            ],
+            "required_capacity": 41,
+            "teacher_id": 18
+        },
+        {
+            "id": 2,
+            "groups": [
+                17,
+                3
+            ],
+            "required_capacity": 34,
+            "teacher_id": 54
+        },
+        {
+            "id": 3,
+            "groups": [
+                7,
+                10
+            ],
+            "required_capacity": 58,
+            "teacher_id": 18
+        },
+        {
+            "id": 4,
+            "groups": [
+                8,
+                4
+            ],
+            "required_capacity": 86,
+            "teacher_id": 11
+        },
+        {
+            "id": 5,
+            "groups": [
+                19
+            ],
+            "required_capacity": 55,
+            "teacher_id": 54
+        },
+        {
+            "id": 6,
+            "groups": [
+                2,
+                10
+            ],
+            "required_capacity": 63,
+            "teacher_id": 18
+        },
+        {
+            "id": 7,
+            "groups": [
+                12,
+                5
+            ],
+            "required_capacity": 26,
+            "teacher_id": 26
+        },
+        {
+            "id": 8,
+            "groups": [
+                9,
+                11
+            ],
+            "required_capacity": 20,
+            "teacher_id": 27
+        },
+        {
+            "id": 9,
+            "groups": [
+                3
+            ],
+            "required_capacity": 32,
+            "teacher_id": 52
+        },
+        {
+            "id": 10,
+            "groups": [
+                19
+            ],
+            "required_capacity": 61,
+            "teacher_id": 46
+        },
+        {
+            "id": 11,
+            "groups": [
+                2,
+                9
+            ],
+            "required_capacity": 33,
+            "teacher_id": 27
+        },
+        {
+            "id": 12,
+            "groups": [
+                11
+            ],
+            "required_capacity": 44,
+            "teacher_id": 35
+        },
+        {
+            "id": 13,
+            "groups": [
+                11
+            ],
+            "required_capacity": 27,
+            "teacher_id": 57
+        },
+        {
+            "id": 14,
+            "groups": [
+                17
+            ],
+            "required_capacity": 24,
+            "teacher_id": 45
+        },
+        {
+            "id": 15,
+            "groups": [
+                2
+            ],
+            "required_capacity": 24,
+            "teacher_id": 61
+        },
+        {
+            "id": 16,
+            "groups": [
+                3,
+                10
+            ],
+            "required_capacity": 85,
+            "teacher_id": 40
+        },
+        {
+            "id": 17,
+            "groups": [
+                18
+            ],
+            "required_capacity": 60,
+            "teacher_id": 34
+        },
+        {
+            "id": 18,
+            "groups": [
+                5
+            ],
+            "required_capacity": 26,
+            "teacher_id": 28
+        },
+        {
+            "id": 19,
+            "groups": [
+                12,
+                18
+            ],
+            "required_capacity": 38,
+            "teacher_id": 42
+        },
+        {
+            "id": 20,
+            "groups": [
+                16
+            ],
+            "required_capacity": 76,
+            "teacher_id": 42
+        },
+        {
+            "id": 21,
+            "groups": [
+                6
+            ],
+            "required_capacity": 23,
+            "teacher_id": 50
+        },
+        {
+            "id": 22,
+            "groups": [
+                11
+            ],
+            "required_capacity": 62,
+            "teacher_id": 14
+        },
+        {
+            "id": 23,
+            "groups": [
+                2
+            ],
+            "required_capacity": 83,
+            "teacher_id": 55
+        },
+        {
+            "id": 24,
+            "groups": [
+                14,
+                5
+            ],
+            "required_capacity": 41,
+            "teacher_id": 41
+        },
+        {
+            "id": 25,
+            "groups": [
+                12
+            ],
+            "required_capacity": 79,
+            "teacher_id": 32
+        },
+        {
+            "id": 26,
+            "groups": [
+                15,
+                12
+            ],
+            "required_capacity": 78,
+            "teacher_id": 33
+        },
+        {
+            "id": 27,
+            "groups": [
+                12
+            ],
+            "required_capacity": 80,
+            "teacher_id": 17
+        },
+        {
+            "id": 28,
+            "groups": [
+                12,
+                4
+            ],
+            "required_capacity": 96,
+            "teacher_id": 26
+        },
+        {
+            "id": 29,
+            "groups": [
+                1,
+                3
+            ],
+            "required_capacity": 61,
+            "teacher_id": 62
+        },
+        {
+            "id": 30,
+            "groups": [
+                6
+            ],
+            "required_capacity": 35,
+            "teacher_id": 5
+        },
+        {
+            "id": 31,
+            "groups": [
+                12
+            ],
+            "required_capacity": 84,
+            "teacher_id": 63
+        },
+        {
+            "id": 32,
+            "groups": [
+                8,
+                16
+            ],
+            "required_capacity": 59,
+            "teacher_id": 8
+        },
+        {
+            "id": 33,
+            "groups": [
+                1,
+                12
+            ],
+            "required_capacity": 96,
+            "teacher_id": 49
+        },
+        {
+            "id": 34,
+            "groups": [
+                8
+            ],
+            "required_capacity": 30,
+            "teacher_id": 17
+        },
+        {
+            "id": 35,
+            "groups": [
+                15,
+                9
+            ],
+            "required_capacity": 44,
+            "teacher_id": 65
+        },
+        {
+            "id": 36,
+            "groups": [
+                17,
+                1
+            ],
+            "required_capacity": 53,
+            "teacher_id": 50
+        },
+        {
+            "id": 37,
+            "groups": [
+                0
+            ],
+            "required_capacity": 64,
+            "teacher_id": 17
+        },
+        {
+            "id": 38,
+            "groups": [
+                12,
+                8
+            ],
+            "required_capacity": 96,
+            "teacher_id": 47
+        },
+        {
+            "id": 39,
+            "groups": [
+                19
+            ],
+            "required_capacity": 49,
+            "teacher_id": 33
+        },
+        {
+            "id": 40,
+            "groups": [
+                1,
+                10
+            ],
+            "required_capacity": 39,
+            "teacher_id": 46
+        },
+        {
+            "id": 41,
+            "groups": [
+                13,
+                17
+            ],
+            "required_capacity": 54,
+            "teacher_id": 22
+        },
+        {
+            "id": 42,
+            "groups": [
+                2
+            ],
+            "required_capacity": 57,
+            "teacher_id": 50
+        },
+        {
+            "id": 43,
+            "groups": [
+                19
+            ],
+            "required_capacity": 50,
+            "teacher_id": 42
+        },
+        {
+            "id": 44,
+            "groups": [
+                0
+            ],
+            "required_capacity": 43,
+            "teacher_id": 24
+        },
+        {
+            "id": 45,
+            "groups": [
+                9,
+                5
+            ],
+            "required_capacity": 57,
+            "teacher_id": 6
+        },
+        {
+            "id": 46,
+            "groups": [
+                0
+            ],
+            "required_capacity": 70,
+            "teacher_id": 18
+        },
+        {
+            "id": 47,
+            "groups": [
+                2,
+                7
+            ],
+            "required_capacity": 59,
+            "teacher_id": 2
+        },
+        {
+            "id": 48,
+            "groups": [
+                19
+            ],
+            "required_capacity": 44,
+            "teacher_id": 30
+        },
+        {
+            "id": 49,
+            "groups": [
+                0,
+                13
+            ],
+            "required_capacity": 85,
+            "teacher_id": 32
+        },
+        {
+            "id": 50,
+            "groups": [
+                6
+            ],
+            "required_capacity": 100,
+            "teacher_id": 49
+        },
+        {
+            "id": 51,
+            "groups": [
+                10
+            ],
+            "required_capacity": 55,
+            "teacher_id": 8
+        },
+        {
+            "id": 52,
+            "groups": [
+                15
+            ],
+            "required_capacity": 64,
+            "teacher_id": 42
+        },
+        {
+            "id": 53,
+            "groups": [
+                12,
+                5
+            ],
+            "required_capacity": 50,
+            "teacher_id": 58
+        },
+        {
+            "id": 54,
+            "groups": [
+                3,
+                5
+            ],
+            "required_capacity": 32,
+            "teacher_id": 53
+        },
+        {
+            "id": 55,
+            "groups": [
+                7,
+                9
+            ],
+            "required_capacity": 31,
+            "teacher_id": 25
+        },
+        {
+            "id": 56,
+            "groups": [
+                10,
+                11
+            ],
+            "required_capacity": 60,
+            "teacher_id": 13
+        },
+        {
+            "id": 57,
+            "groups": [
+                15
+            ],
+            "required_capacity": 32,
+            "teacher_id": 40
+        },
+        {
+            "id": 58,
+            "groups": [
+                17,
+                8
+            ],
+            "required_capacity": 47,
+            "teacher_id": 48
+        },
+        {
+            "id": 59,
+            "groups": [
+                19
+            ],
+            "required_capacity": 79,
+            "teacher_id": 17
+        },
+        {
+            "id": 60,
+            "groups": [
+                15,
+                13
+            ],
+            "required_capacity": 49,
+            "teacher_id": 62
+        },
+        {
+            "id": 61,
+            "groups": [
+                5,
+                18
+            ],
+            "required_capacity": 43,
+            "teacher_id": 26
+        },
+        {
+            "id": 62,
+            "groups": [
+                7
+            ],
+            "required_capacity": 66,
+            "teacher_id": 2
+        },
+        {
+            "id": 63,
+            "groups": [
+                4,
+                19
+            ],
+            "required_capacity": 69,
+            "teacher_id": 19
+        },
+        {
+            "id": 64,
+            "groups": [
+                13
+            ],
+            "required_capacity": 62,
+            "teacher_id": 49
+        },
+        {
+            "id": 65,
+            "groups": [
+                10
+            ],
+            "required_capacity": 92,
+            "teacher_id": 32
+        },
+        {
+            "id": 66,
+            "groups": [
+                6
+            ],
+            "required_capacity": 98,
+            "teacher_id": 6
+        },
+        {
+            "id": 67,
+            "groups": [
+                3,
+                16
+            ],
+            "required_capacity": 61,
+            "teacher_id": 19
+        },
+        {
+            "id": 68,
+            "groups": [
+                4
+            ],
+            "required_capacity": 33,
+            "teacher_id": 57
+        },
+        {
+            "id": 69,
+            "groups": [
+                8
+            ],
+            "required_capacity": 76,
+            "teacher_id": 24
+        },
+        {
+            "id": 70,
+            "groups": [
+                15,
+                9
+            ],
+            "required_capacity": 100,
+            "teacher_id": 27
+        },
+        {
+            "id": 71,
+            "groups": [
+                14,
+                4
+            ],
+            "required_capacity": 69,
+            "teacher_id": 18
+        },
+        {
+            "id": 72,
+            "groups": [
+                10
+            ],
+            "required_capacity": 56,
+            "teacher_id": 17
+        },
+        {
+            "id": 73,
+            "groups": [
+                13,
+                10
+            ],
+            "required_capacity": 90,
+            "teacher_id": 14
+        },
+        {
+            "id": 74,
+            "groups": [
+                11,
+                6
+            ],
+            "required_capacity": 28,
+            "teacher_id": 51
+        },
+        {
+            "id": 75,
+            "groups": [
+                11
+            ],
+            "required_capacity": 23,
+            "teacher_id": 18
+        },
+        {
+            "id": 76,
+            "groups": [
+                7
+            ],
+            "required_capacity": 45,
+            "teacher_id": 49
+        },
+        {
+            "id": 77,
+            "groups": [
+                1,
+                4
+            ],
+            "required_capacity": 78,
+            "teacher_id": 43
+        },
+        {
+            "id": 78,
+            "groups": [
+                2,
+                4
+            ],
+            "required_capacity": 60,
+            "teacher_id": 34
+        },
+        {
+            "id": 79,
+            "groups": [
+                2,
+                17
+            ],
+            "required_capacity": 80,
+            "teacher_id": 20
+        },
+        {
+            "id": 80,
+            "groups": [
+                7,
+                0
+            ],
+            "required_capacity": 24,
+            "teacher_id": 19
+        },
+        {
+            "id": 81,
+            "groups": [
+                7
+            ],
+            "required_capacity": 31,
+            "teacher_id": 14
+        },
+        {
+            "id": 82,
+            "groups": [
+                5
+            ],
+            "required_capacity": 96,
+            "teacher_id": 28
+        },
+        {
+            "id": 83,
+            "groups": [
+                11
+            ],
+            "required_capacity": 68,
+            "teacher_id": 30
+        },
+        {
+            "id": 84,
+            "groups": [
+                0
+            ],
+            "required_capacity": 52,
+            "teacher_id": 18
+        },
+        {
+            "id": 85,
+            "groups": [
+                10
+            ],
+            "required_capacity": 22,
+            "teacher_id": 41
+        },
+        {
+            "id": 86,
+            "groups": [
+                8,
+                6
+            ],
+            "required_capacity": 88,
+            "teacher_id": 62
+        },
+        {
+            "id": 87,
+            "groups": [
+                16,
+                9
+            ],
+            "required_capacity": 66,
+            "teacher_id": 3
+        },
+        {
+            "id": 88,
+            "groups": [
+                18,
+                11
+            ],
+            "required_capacity": 32,
+            "teacher_id": 22
+        },
+        {
+            "id": 89,
+            "groups": [
+                3,
+                10
+            ],
+            "required_capacity": 23,
+            "teacher_id": 12
+        },
+        {
+            "id": 90,
+            "groups": [
+                2,
+                7
+            ],
+            "required_capacity": 45,
+            "teacher_id": 7
+        },
+        {
+            "id": 91,
+            "groups": [
+                5,
+                3
+            ],
+            "required_capacity": 79,
+            "teacher_id": 42
+        },
+        {
+            "id": 92,
+            "groups": [
+                5
+            ],
+            "required_capacity": 29,
+            "teacher_id": 58
+        },
+        {
+            "id": 93,
+            "groups": [
+                1
+            ],
+            "required_capacity": 20,
+            "teacher_id": 37
+        },
+        {
+            "id": 94,
+            "groups": [
+                11,
+                12
+            ],
+            "required_capacity": 99,
+            "teacher_id": 41
+        },
+        {
+            "id": 95,
+            "groups": [
+                9,
+                2
+            ],
+            "required_capacity": 25,
+            "teacher_id": 34
+        },
+        {
+            "id": 96,
+            "groups": [
+                4
+            ],
+            "required_capacity": 88,
+            "teacher_id": 4
+        },
+        {
+            "id": 97,
+            "groups": [
+                8,
+                12
+            ],
+            "required_capacity": 47,
+            "teacher_id": 40
+        },
+        {
+            "id": 98,
+            "groups": [
+                1
+            ],
+            "required_capacity": 84,
+            "teacher_id": 54
+        },
+        {
+            "id": 99,
+            "groups": [
+                17,
+                6
+            ],
+            "required_capacity": 69,
+            "teacher_id": 61
+        },
+        {
+            "id": 100,
+            "groups": [
+                16,
+                12
+            ],
+            "required_capacity": 80,
+            "teacher_id": 61
+        },
+        {
+            "id": 101,
+            "groups": [
+                16,
+                19
+            ],
+            "required_capacity": 39,
+            "teacher_id": 34
+        },
+        {
+            "id": 102,
+            "groups": [
+                9,
+                15
+            ],
+            "required_capacity": 75,
+            "teacher_id": 3
+        },
+        {
+            "id": 103,
+            "groups": [
+                8,
+                1
+            ],
+            "required_capacity": 27,
+            "teacher_id": 51
+        },
+        {
+            "id": 104,
+            "groups": [
+                8,
+                1
+            ],
+            "required_capacity": 79,
+            "teacher_id": 10
+        },
+        {
+            "id": 105,
+            "groups": [
+                4
+            ],
+            "required_capacity": 81,
+            "teacher_id": 59
+        },
+        {
+            "id": 106,
+            "groups": [
+                1,
+                5
+            ],
+            "required_capacity": 71,
+            "teacher_id": 63
+        },
+        {
+            "id": 107,
+            "groups": [
+                9,
+                1
+            ],
+            "required_capacity": 72,
+            "teacher_id": 66
+        },
+        {
+            "id": 108,
+            "groups": [
+                11
+            ],
+            "required_capacity": 97,
+            "teacher_id": 51
+        },
+        {
+            "id": 109,
+            "groups": [
+                6,
+                1
+            ],
+            "required_capacity": 73,
+            "teacher_id": 55
+        },
+        {
+            "id": 110,
+            "groups": [
+                10,
+                11
+            ],
+            "required_capacity": 98,
+            "teacher_id": 60
+        },
+        {
+            "id": 111,
+            "groups": [
+                13
+            ],
+            "required_capacity": 58,
+            "teacher_id": 33
+        },
+        {
+            "id": 112,
+            "groups": [
+                12,
+                5
+            ],
+            "required_capacity": 63,
+            "teacher_id": 51
+        },
+        {
+            "id": 113,
+            "groups": [
+                17,
+                16
+            ],
+            "required_capacity": 26,
+            "teacher_id": 11
+        },
+        {
+            "id": 114,
+            "groups": [
+                7
+            ],
+            "required_capacity": 92,
+            "teacher_id": 44
+        },
+        {
+            "id": 115,
+            "groups": [
+                10
+            ],
+            "required_capacity": 78,
+            "teacher_id": 61
+        },
+        {
+            "id": 116,
+            "groups": [
+                16,
+                5
+            ],
+            "required_capacity": 48,
+            "teacher_id": 55
+        },
+        {
+            "id": 117,
+            "groups": [
+                13,
+                5
+            ],
+            "required_capacity": 36,
+            "teacher_id": 14
+        },
+        {
+            "id": 118,
+            "groups": [
+                10
+            ],
+            "required_capacity": 32,
+            "teacher_id": 52
+        },
+        {
+            "id": 119,
+            "groups": [
+                11
+            ],
+            "required_capacity": 49,
+            "teacher_id": 25
+        },
+        {
+            "id": 120,
+            "groups": [
+                17,
+                19
+            ],
+            "required_capacity": 39,
+            "teacher_id": 50
+        },
+        {
+            "id": 121,
+            "groups": [
+                16,
+                13
+            ],
+            "required_capacity": 41,
+            "teacher_id": 53
+        },
+        {
+            "id": 122,
+            "groups": [
+                17
+            ],
+            "required_capacity": 41,
+            "teacher_id": 35
+        },
+        {
+            "id": 123,
+            "groups": [
+                7
+            ],
+            "required_capacity": 29,
+            "teacher_id": 54
+        },
+        {
+            "id": 124,
+            "groups": [
+                13
+            ],
+            "required_capacity": 49,
+            "teacher_id": 16
+        },
+        {
+            "id": 125,
+            "groups": [
+                19,
+                11
+            ],
+            "required_capacity": 53,
+            "teacher_id": 45
+        },
+        {
+            "id": 126,
+            "groups": [
+                17,
+                8
+            ],
+            "required_capacity": 45,
+            "teacher_id": 61
+        },
+        {
+            "id": 127,
+            "groups": [
+                9
+            ],
+            "required_capacity": 75,
+            "teacher_id": 7
+        },
+        {
+            "id": 128,
+            "groups": [
+                2,
+                18
+            ],
+            "required_capacity": 96,
+            "teacher_id": 62
+        },
+        {
+            "id": 129,
+            "groups": [
+                11,
+                13
+            ],
+            "required_capacity": 73,
+            "teacher_id": 32
+        },
+        {
+            "id": 130,
+            "groups": [
+                18
+            ],
+            "required_capacity": 45,
+            "teacher_id": 11
+        },
+        {
+            "id": 131,
+            "groups": [
+                15,
+                3
+            ],
+            "required_capacity": 49,
+            "teacher_id": 67
+        },
+        {
+            "id": 132,
+            "groups": [
+                7
+            ],
+            "required_capacity": 43,
+            "teacher_id": 34
+        },
+        {
+            "id": 133,
+            "groups": [
+                15,
+                18
+            ],
+            "required_capacity": 40,
+            "teacher_id": 14
+        },
+        {
+            "id": 134,
+            "groups": [
+                1,
+                7
+            ],
+            "required_capacity": 66,
+            "teacher_id": 21
+        },
+        {
+            "id": 135,
+            "groups": [
+                5,
+                7
+            ],
+            "required_capacity": 29,
+            "teacher_id": 17
+        },
+        {
+            "id": 136,
+            "groups": [
+                18
+            ],
+            "required_capacity": 33,
+            "teacher_id": 45
+        },
+        {
+            "id": 137,
+            "groups": [
+                6,
+                12
+            ],
+            "required_capacity": 72,
+            "teacher_id": 49
+        },
+        {
+            "id": 138,
+            "groups": [
+                9
+            ],
+            "required_capacity": 64,
+            "teacher_id": 19
+        },
+        {
+            "id": 139,
+            "groups": [
+                14
+            ],
+            "required_capacity": 48,
+            "teacher_id": 59
+        },
+        {
+            "id": 140,
+            "groups": [
+                17
+            ],
+            "required_capacity": 61,
+            "teacher_id": 16
+        },
+        {
+            "id": 141,
+            "groups": [
+                10,
+                12
+            ],
+            "required_capacity": 94,
+            "teacher_id": 31
+        },
+        {
+            "id": 142,
+            "groups": [
+                18
+            ],
+            "required_capacity": 56,
+            "teacher_id": 33
+        },
+        {
+            "id": 143,
+            "groups": [
+                8,
+                6
+            ],
+            "required_capacity": 84,
+            "teacher_id": 1
+        },
+        {
+            "id": 144,
+            "groups": [
+                10,
+                3
+            ],
+            "required_capacity": 20,
+            "teacher_id": 44
+        },
+        {
+            "id": 145,
+            "groups": [
+                9
+            ],
+            "required_capacity": 99,
+            "teacher_id": 60
+        },
+        {
+            "id": 146,
+            "groups": [
+                4
+            ],
+            "required_capacity": 70,
+            "teacher_id": 2
+        },
+        {
+            "id": 147,
+            "groups": [
+                15
+            ],
+            "required_capacity": 100,
+            "teacher_id": 62
+        },
+        {
+            "id": 148,
+            "groups": [
+                6,
+                15
+            ],
+            "required_capacity": 40,
+            "teacher_id": 54
+        },
+        {
+            "id": 149,
+            "groups": [
+                16
+            ],
+            "required_capacity": 89,
+            "teacher_id": 23
+        },
+        {
+            "id": 150,
+            "groups": [
+                10,
+                0
+            ],
+            "required_capacity": 41,
+            "teacher_id": 66
+        },
+        {
+            "id": 151,
+            "groups": [
+                11,
+                0
+            ],
+            "required_capacity": 61,
+            "teacher_id": 18
+        },
+        {
+            "id": 152,
+            "groups": [
+                6,
+                1
+            ],
+            "required_capacity": 49,
+            "teacher_id": 48
+        },
+        {
+            "id": 153,
+            "groups": [
+                5
+            ],
+            "required_capacity": 33,
+            "teacher_id": 50
+        },
+        {
+            "id": 154,
+            "groups": [
+                15,
+                18
+            ],
+            "required_capacity": 72,
+            "teacher_id": 58
+        },
+        {
+            "id": 155,
+            "groups": [
+                5
+            ],
+            "required_capacity": 67,
+            "teacher_id": 45
+        },
+        {
+            "id": 156,
+            "groups": [
+                13,
+                9
+            ],
+            "required_capacity": 43,
+            "teacher_id": 65
+        },
+        {
+            "id": 157,
+            "groups": [
+                9
+            ],
+            "required_capacity": 68,
+            "teacher_id": 28
+        },
+        {
+            "id": 158,
+            "groups": [
+                5,
+                6
+            ],
+            "required_capacity": 99,
+            "teacher_id": 15
+        },
+        {
+            "id": 159,
+            "groups": [
+                12
+            ],
+            "required_capacity": 20,
+            "teacher_id": 53
+        },
+        {
+            "id": 160,
+            "groups": [
+                13
+            ],
+            "required_capacity": 83,
+            "teacher_id": 38
+        },
+        {
+            "id": 161,
+            "groups": [
+                11
+            ],
+            "required_capacity": 39,
+            "teacher_id": 18
+        },
+        {
+            "id": 162,
+            "groups": [
+                3,
+                16
+            ],
+            "required_capacity": 24,
+            "teacher_id": 8
+        },
+        {
+            "id": 163,
+            "groups": [
+                9,
+                19
+            ],
+            "required_capacity": 43,
+            "teacher_id": 6
+        },
+        {
+            "id": 164,
+            "groups": [
+                13,
+                1
+            ],
+            "required_capacity": 39,
+            "teacher_id": 65
+        },
+        {
+            "id": 165,
+            "groups": [
+                15
+            ],
+            "required_capacity": 96,
+            "teacher_id": 20
+        },
+        {
+            "id": 166,
+            "groups": [
+                4,
+                7
+            ],
+            "required_capacity": 57,
+            "teacher_id": 13
+        },
+        {
+            "id": 167,
+            "groups": [
+                17,
+                6
+            ],
+            "required_capacity": 44,
+            "teacher_id": 44
+        },
+        {
+            "id": 168,
+            "groups": [
+                19,
+                16
+            ],
+            "required_capacity": 65,
+            "teacher_id": 32
+        },
+        {
+            "id": 169,
+            "groups": [
+                11,
+                16
+            ],
+            "required_capacity": 38,
+            "teacher_id": 38
+        },
+        {
+            "id": 170,
+            "groups": [
+                3
+            ],
+            "required_capacity": 85,
+            "teacher_id": 37
+        },
+        {
+            "id": 171,
+            "groups": [
+                4,
+                7
+            ],
+            "required_capacity": 49,
+            "teacher_id": 34
+        },
+        {
+            "id": 172,
+            "groups": [
+                3,
+                19
+            ],
+            "required_capacity": 96,
+            "teacher_id": 64
+        },
+        {
+            "id": 173,
+            "groups": [
+                5
+            ],
+            "required_capacity": 26,
+            "teacher_id": 58
+        },
+        {
+            "id": 174,
+            "groups": [
+                19
+            ],
+            "required_capacity": 71,
+            "teacher_id": 50
+        },
+        {
+            "id": 175,
+            "groups": [
+                13
+            ],
+            "required_capacity": 51,
+            "teacher_id": 62
+        },
+        {
+            "id": 176,
+            "groups": [
+                19
+            ],
+            "required_capacity": 25,
+            "teacher_id": 1
+        },
+        {
+            "id": 177,
+            "groups": [
+                16,
+                13
+            ],
+            "required_capacity": 38,
+            "teacher_id": 31
+        },
+        {
+            "id": 178,
+            "groups": [
+                2
+            ],
+            "required_capacity": 84,
+            "teacher_id": 4
+        },
+        {
+            "id": 179,
+            "groups": [
+                7,
+                12
+            ],
+            "required_capacity": 26,
+            "teacher_id": 63
+        },
+        {
+            "id": 180,
+            "groups": [
+                3
+            ],
+            "required_capacity": 64,
+            "teacher_id": 30
+        },
+        {
+            "id": 181,
+            "groups": [
+                15
+            ],
+            "required_capacity": 79,
+            "teacher_id": 52
+        },
+        {
+            "id": 182,
+            "groups": [
+                7
+            ],
+            "required_capacity": 42,
+            "teacher_id": 34
+        },
+        {
+            "id": 183,
+            "groups": [
+                2
+            ],
+            "required_capacity": 78,
+            "teacher_id": 64
+        },
+        {
+            "id": 184,
+            "groups": [
+                17
+            ],
+            "required_capacity": 84,
+            "teacher_id": 65
+        },
+        {
+            "id": 185,
+            "groups": [
+                19,
+                15
+            ],
+            "required_capacity": 71,
+            "teacher_id": 33
+        },
+        {
+            "id": 186,
+            "groups": [
+                11
+            ],
+            "required_capacity": 40,
+            "teacher_id": 25
+        },
+        {
+            "id": 187,
+            "groups": [
+                11
+            ],
+            "required_capacity": 52,
+            "teacher_id": 43
+        },
+        {
+            "id": 188,
+            "groups": [
+                0
+            ],
+            "required_capacity": 36,
+            "teacher_id": 44
+        },
+        {
+            "id": 189,
+            "groups": [
+                13
+            ],
+            "required_capacity": 38,
+            "teacher_id": 15
+        },
+        {
+            "id": 190,
+            "groups": [
+                2
+            ],
+            "required_capacity": 45,
+            "teacher_id": 30
+        },
+        {
+            "id": 191,
+            "groups": [
+                9
+            ],
+            "required_capacity": 52,
+            "teacher_id": 12
+        },
+        {
+            "id": 192,
+            "groups": [
+                9
+            ],
+            "required_capacity": 81,
+            "teacher_id": 63
+        },
+        {
+            "id": 193,
+            "groups": [
+                13
+            ],
+            "required_capacity": 100,
+            "teacher_id": 29
+        },
+        {
+            "id": 194,
+            "groups": [
+                12
+            ],
+            "required_capacity": 32,
+            "teacher_id": 29
+        },
+        {
+            "id": 195,
+            "groups": [
+                6,
+                10
+            ],
+            "required_capacity": 76,
+            "teacher_id": 45
+        },
+        {
+            "id": 196,
+            "groups": [
+                5,
+                15
+            ],
+            "required_capacity": 24,
+            "teacher_id": 11
+        },
+        {
+            "id": 197,
+            "groups": [
+                19,
+                12
+            ],
+            "required_capacity": 59,
+            "teacher_id": 27
+        },
+        {
+            "id": 198,
+            "groups": [
+                11,
+                5
+            ],
+            "required_capacity": 34,
+            "teacher_id": 43
+        },
+        {
+            "id": 199,
+            "groups": [
+                8,
+                6
+            ],
+            "required_capacity": 47,
+            "teacher_id": 47
+        }
+    ]
+}

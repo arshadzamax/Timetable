@@ -1,0 +1,17 @@
+Instance,CP_Penalty,GA_Mean,GA_StdDev,Final_Hybrid_Mean,Final_Hybrid_StdDev,Avg_Runtime
+ITC2007_comp01.json,920,872,4.47,852,19.24,1.49
+large_instance_01.json,2070,1782,38.99,970,39.37,4.01
+large_instance_02.json,1980,1730,14.14,980,12.25,3.9
+large_instance_03.json,1950,1714,23.02,1042,46.04,3.94
+large_instance_04.json,2140,1876,20.74,1056,16.73,3.69
+large_instance_05.json,2110,1838,16.43,1014,42.78,3.77
+medium_instance_01.json,620,460,18.71,72,13.04,1.68
+medium_instance_02.json,660,488,27.75,106,20.74,1.62
+medium_instance_03.json,700,518,13.04,106,15.17,1.7
+medium_instance_04.json,660,534,16.73,130,12.25,1.38
+medium_instance_05.json,610,470,18.71,132,24.9,1.61
+small_instance_01.json,180,90,12.25,2,4.47,0.61
+small_instance_02.json,220,114,8.94,2,4.47,0.72
+small_instance_03.json,200,86,19.49,2,4.47,0.71
+small_instance_04.json,160,66,15.17,0,0.0,0.72
+small_instance_05.json,180,96,16.73,2,4.47,0.65

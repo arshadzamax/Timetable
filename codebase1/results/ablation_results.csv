@@ -1,0 +1,17 @@
+Instance,Family,CP_Penalty,Path_A_Penalty(Full),Path_B_Penalty(TS_Only),Advantage_of_GA
+ITC2007_comp01.json,ITC2007,920,840,890,50
+large_instance_01.json,large,2070,910,920,10
+large_instance_02.json,large,1980,1050,950,-100
+large_instance_03.json,large,1950,1010,1040,30
+large_instance_04.json,large,2140,1010,1050,40
+large_instance_05.json,large,2110,1000,970,-30
+medium_instance_01.json,medium,620,90,80,-10
+medium_instance_02.json,medium,660,130,90,-40
+medium_instance_03.json,medium,700,160,110,-50
+medium_instance_04.json,medium,660,100,100,0
+medium_instance_05.json,medium,610,150,160,10
+small_instance_01.json,small,180,0,0,0
+small_instance_02.json,small,220,0,0,0
+small_instance_03.json,small,200,10,0,-10
+small_instance_04.json,small,160,0,0,0
+small_instance_05.json,small,180,0,0,0
