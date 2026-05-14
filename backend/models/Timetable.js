@@ -40,5 +40,5 @@ const TimetableSchema = new mongoose.Schema(
   { timestamps: true }
 );
 
-const Timetable = mongoose.model("Timetable", TimetableSchema);
+const Timetable = mongoose.models.Timetable || mongoose.model("Timetable", TimetableSchema);
 export default Timetable;

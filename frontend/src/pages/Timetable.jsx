@@ -23,6 +23,7 @@ import {
   Home as HomeIcon,
   Bell,
 } from "lucide-react"
+import Chatbot from "@/components/Chatbot"
 
 // Axios configuration
 const api = axios.create({
@@ -698,6 +699,8 @@ export default function TimetablePage() {
           </div>
         </div>
       </main>
+
+      <Chatbot context={selected} />
     </div>
   )
 }

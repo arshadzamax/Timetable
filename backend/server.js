@@ -8,6 +8,7 @@ import { facultyRouter, } from "./routes/facultyRoute.js";
 import { roomsRouter, } from "./routes/roomsRoute.js";
 import { timetablesRouter, } from "./routes/timetableRoute.js";
 import { notificationsRouter, } from "./routes/notificationsRoute.js";
+import { chatRouter } from "./routes/chatRoute.js";
 
 dotenv.config({ quiet: true });
 
@@ -24,6 +25,7 @@ app.use("/api/faculty", facultyRouter);
 app.use("/api/rooms", roomsRouter);
 app.use("/api/timetables", timetablesRouter);
 app.use("/api/notifications", notificationsRouter);
+app.use("/api/chat", chatRouter);
 
 
 process.env.PORT || 5000;

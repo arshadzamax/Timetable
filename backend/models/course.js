@@ -27,6 +27,6 @@ const CourseSchema = new mongoose.Schema(
   { timestamps: true }
 );
 
-const Course = mongoose.model("Course", CourseSchema);
+const Course = mongoose.models.Course || mongoose.model("Course", CourseSchema);
 
 export default Course;
